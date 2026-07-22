@@ -1,0 +1,30 @@
+[
+    {
+        "roll_number": "DS034",
+        "name": "Rubab",
+        "age": 22,
+        "department": "Computer Science",
+        "marks": 89.0
+    },
+    {
+        "roll_number": "CS123",
+        "name": "Laila",
+        "age": 21,
+        "department": "Artificial intelligence",
+        "marks": 78.0
+    },
+    {
+        "roll_number": "CS456",
+        "name": "Ali khan",
+        "age": 20,
+        "department": "Data Science",
+        "marks": 89.0
+    },
+    {
+        "roll_number": "DS378",
+        "name": "Sara",
+        "age": 24,
+        "department": "Data Science",
+        "marks": 73.0
+    }
+]

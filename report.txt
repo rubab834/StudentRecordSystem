@@ -1,0 +1,17 @@
+STUDENT RECORD MANAGEMENT SYSTEM REPORT
+=============================================
+
+Timestamp of Report Generation: 2026-07-22 19:58:23.189125
+
+Total Number of Students: 4
+
+Students in Each Department:
+Computer Science: 1
+Artificial intelligence: 1
+Data Science: 2
+
+Student with Highest Marks:
+Roll Number: DS034
+Name: Rubab
+Department: Computer Science
+Marks: 89.0
